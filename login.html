@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ - สงกรานต์</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Songkran</div>
+        <nav>
+            <a href="index.html">หน้าหลัก</a>
+            <a href="culture.html">วัฒนธรรม</a>
+            <a href="traditions.html">ประเพณี</a>
+            <a href="gallery.html">แกลเลอรี</a>
+            <a href="login.html">เข้าสู่ระบบ</a>
+        </nav>
+    </header>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>ยินดีต้อนรับ</h2>
+            <form action="login" method="POST">
+                <div class="form-group">
+                    <label for="username">ชื่อผู้ใช้</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">รหัสผ่าน</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="auth-btn">เข้าสู่ระบบ</button>
+            </form>
+            <p style="text-align: center; margin-top: 1.5rem; color: var(--text-dark);">
+                ยังไม่มีบัญชี? <a href="signup.html"
+                    style="color: var(--accent-blue); font-weight: 600; text-decoration: none;">ลงทะเบียน</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-text">จัดทำโดย 67162110374-2</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

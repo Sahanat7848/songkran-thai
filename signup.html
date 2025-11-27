@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียน - สงกรานต์</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Songkran</div>
+        <nav>
+            <a href="index.html">หน้าหลัก</a>
+            <a href="culture.html">วัฒนธรรม</a>
+            <a href="traditions.html">ประเพณี</a>
+            <a href="gallery.html">แกลเลอรี</a>
+            <a href="login.html">เข้าสู่ระบบ</a>
+        </nav>
+    </header>
+
+    <div class="auth-container" style="padding: 2rem 0;">
+        <div class="auth-box">
+            <h2>สร้างบัญชีใหม่</h2>
+            <form action="signup" method="POST">
+                <div class="form-group">
+                    <label for="firstname">ชื่อ</label>
+                    <input type="text" id="firstname" name="firstname" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastname">นามสกุล</label>
+                    <input type="text" id="lastname" name="lastname" required>
+                </div>
+                <div class="form-group">
+                    <label for="province">จังหวัด</label>
+                    <select id="province" name="province">
+                        <option value="bangkok">กรุงเทพมหานคร</option>
+                        <option value="chiangmai">เชียงใหม่</option>
+                        <option value="phuket">ภูเก็ต</option>
+                        <option value="khonkaen">ขอนแก่น</option>
+                        <option value="other">อื่นๆ</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="nationality">สัญชาติ</label>
+                    <input type="text" id="nationality" name="nationality" placeholder="เช่น ไทย" required>
+                </div>
+                <div class="form-group">
+                    <label for="username">ชื่อผู้ใช้</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">รหัสผ่าน</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="auth-btn">ยืนยันการลงทะเบียน</button>
+            </form>
+            <p style="text-align: center; margin-top: 1.5rem; color: var(--text-dark);">
+                มีบัญชีอยู่แล้ว? <a href="login.html"
+                    style="color: var(--accent-blue); font-weight: 600; text-decoration: none;">เข้าสู่ระบบ</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-text">จัดทำโดย 67162110374-2</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
